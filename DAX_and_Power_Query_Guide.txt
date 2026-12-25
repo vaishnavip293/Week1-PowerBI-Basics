@@ -1,0 +1,23 @@
+WEEK 1 – POWER BI DAX FORMULAS
+
+Calculated columns (Modeling / Table tools > New column):
+
+Total = 'SalesData'[Qty] * 'SalesData'[Price]
+
+Profit = ('SalesData'[Price] - 'SalesData'[UnitCost]) * 'SalesData'[Qty]
+
+Measures (Modeling > New measure):
+
+Total Revenue = SUM('SalesData'[Total])
+
+Total Profit = SUM('SalesData'[Profit])
+
+Total Quantity = SUM('SalesData'[Qty])
+
+Power Query:
+- Select Region and Product columns.
+- Transform > Replace Values.
+- Replace null values with Not Available in text columns.
+- Check data types: OrderID/Text, OrderDate/Date, Region/Text, Product/Text,
+  Qty/Whole Number, Price/Decimal Number or Fixed Decimal Number,
+  UnitCost/Decimal Number or Fixed Decimal Number.
